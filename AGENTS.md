@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- External waterenergy.com nav/footer destinations live in src/components/site/links.ts; the landing page is /residential and / redirects to it. Why: this page extends the existing site, so links must stay centralized.

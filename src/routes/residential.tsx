@@ -1,0 +1,335 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, Droplets, Leaf, ShieldCheck, Sparkles, Sun, Wind, Feather } from "lucide-react";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { PRODUCT_IMAGE_ALT_URL, PRODUCT_IMAGE_URL, STORM_DELUXE_URL } from "@/components/site/links";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import heroVideo from "@/assets/hero-residential.mp4.asset.json";
+import residence from "@/assets/residence.jpg";
+import laundryRoom from "@/assets/laundry-room.jpg";
+import bed from "@/assets/luxury-bed.jpg";
+import towels from "@/assets/white-towels.jpg";
+import folding from "@/assets/folding-linens.jpg";
+
+const TITLE = "Storm Deluxe Residential Ozone Laundry | Water Energy";
+const DESC =
+  "A new standard in luxury laundry. Storm Deluxe brings ozone laundry technology home for fresher, brighter, softer linens with fewer chemicals.";
+
+export const Route = createFileRoute("/residential")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESC },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESC },
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: PRODUCT_IMAGE_URL },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: PRODUCT_IMAGE_URL },
+    ],
+  }),
+  component: ResidentialPage,
+});
+
+const btnPrimary =
+  "inline-flex items-center justify-center gap-3 bg-primary px-8 py-4 font-display text-xs font-semibold uppercase tracking-[0.25em] text-primary-foreground transition-all hover:bg-primary/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2";
+const btnGhost =
+  "inline-flex items-center justify-center gap-3 border border-ink-foreground/60 px-8 py-4 font-display text-xs font-semibold uppercase tracking-[0.25em] text-ink-foreground transition-all hover:bg-ink-foreground hover:text-ink";
+
+const BENEFITS = [
+  { icon: Wind, title: "Fresher", text: "Enjoy fresh-smelling laundry by addressing the odors that traditional washing can leave behind." },
+  { icon: Sun, title: "Brighter", text: "Help restore the brightness of white linens and towels without relying on optical brighteners." },
+  { icon: Sparkles, title: "Cleaner", text: "Ozone-enriched water helps remove dirt, odors, and microorganisms from laundry." },
+  { icon: Feather, title: "Softer", text: "Reduce chemical residues that can leave towels and fabrics feeling stiff." },
+  { icon: ShieldCheck, title: "Safer", text: "Reduce reliance on harsh laundry chemicals and chlorine-based products." },
+  { icon: Leaf, title: "Greener", text: "Reduce chemical consumption and the environmental impact associated with conventional laundry practices." },
+];
+
+const STEPS = [
+  { n: "01", title: "Water Meets Ozone", text: "The Storm Deluxe introduces ozone into the water supplied to the washing machine.", img: laundryRoom },
+  { n: "02", title: "Ozone-Enhanced Washing", text: "Ozone-enriched water works during the washing cycle to help clean, deodorize, and sanitize laundry.", img: towels },
+  { n: "03", title: "Beautifully Fresh Laundry", text: "Enjoy softer-feeling fabrics, fresher-smelling laundry, and brilliant-looking linens.", img: bed },
+];
+
+// Sourced from the Storm Deluxe product page on waterenergy.com.
+const SPECS: [string, string][] = [
+  ["Model", "GLS² Storm Deluxe"],
+  ["Electrical", "100–240 VAC; 50/60Hz"],
+  ["Water Pressure", "20 – 90 PSI"],
+  ["Water Flow", "4.5 Liters Per Minute"],
+  ["Water Temperature", "32° to 95° F"],
+  ["Dissolved Ozone", "0.6 – 1.5 mg/L (ppm)"],
+  ["Energy Consumption", "25 watts"],
+  ["Dimensions", "14.4” x 10.9” x 3.5” (366 x 277 x 89 mm)"],
+  ["Net Weight", "4.2 lbs (1.9 kg)"],
+  ["Certifications", "CE RoHS · Factory ISO 9001:2015"],
+];
+
+const FEATURES = [
+  "Works with all residential washers, including HE models",
+  "Digital readout with leak detection indicator",
+  "Automatic operation",
+  "No maintenance required",
+  "Installs in 30 minutes or less by most people",
+  "Permanent magnet softens water",
+];
+
+const FAQ = [
+  {
+    q: "What is an ozone laundry system?",
+    a: "An ozone laundry system introduces ozone — sometimes called supercharged oxygen — into the water going to your washing machine, so your laundry is washed in ozone-enriched water to help clean, deodorize, and sanitize it.",
+  },
+  {
+    q: "How does the Storm Deluxe work?",
+    a: "The Storm Deluxe connects to the water supply for your washer and delivers dissolved ozone into the wash water. It runs automatically, and a digital control panel shows power, ozone production (High, Low, Off), and a flow indicator.",
+  },
+  {
+    q: "Can I use Storm Deluxe with my existing washing machine?",
+    a: "Yes. The GLS² Storm Deluxe is designed to work with all residential washers.",
+  },
+  {
+    q: "Is Storm Deluxe compatible with high-efficiency washers?",
+    a: "Yes. It is designed to work with HE washers, which use less water than conventional top-loading washers.",
+  },
+  {
+    q: "Does ozone replace traditional laundry detergent?",
+    a: "Not entirely. Water Energy recommends using only a small amount of detergent — a reduction of 70% or more — and eliminating chlorine bleach and fabric softener for the best results.",
+  },
+  {
+    q: "How does ozone help remove odors?",
+    a: "Ozone deodorizes laundry and destroys mold spores and the bacteria that cause odors, which helps keep clothes from souring and helps keep HE washers smelling good too.",
+  },
+  {
+    q: "Does Storm Deluxe require regular maintenance?",
+    a: "No. The Storm Deluxe operates automatically and requires no maintenance.",
+  },
+  {
+    q: "How difficult is installation?",
+    a: "Most people can install the unit in 30 minutes or less. See the Installation Tips page on waterenergy.com for guidance.",
+  },
+];
+
+function ResidentialPage() {
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        {/* HERO */}
+        <section aria-labelledby="hero-title" className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-ink">
+          <video
+            className="absolute inset-0 h-full w-full object-cover"
+            src={heroVideo.url}
+            poster={residence}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            aria-hidden
+          />
+          <div className="absolute inset-0 bg-hero-scrim" />
+          <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-20 lg:px-10 lg:pb-28">
+            <p className="eyebrow animate-rise text-ink-foreground/80">Storm Deluxe · Residential</p>
+            <h1
+              id="hero-title"
+              className="animate-rise mt-6 max-w-4xl text-4xl font-light leading-[1.05] tracking-tight text-ink-foreground [animation-delay:150ms] sm:text-6xl lg:text-7xl"
+            >
+              A New Standard in <span className="font-semibold">Luxury Laundry.</span>
+            </h1>
+            <p className="animate-rise mt-6 max-w-xl text-base leading-relaxed text-ink-foreground/85 [animation-delay:300ms] sm:text-lg">
+              Experience the power of ozone laundry technology with Storm Deluxe. Enjoy fresher, brighter, softer laundry while
+              reducing your reliance on traditional laundry chemicals.
+            </p>
+            <div className="animate-rise mt-10 flex flex-col gap-4 [animation-delay:450ms] sm:flex-row">
+              <a href={STORM_DELUXE_URL} className={btnPrimary}>
+                Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
+              </a>
+              <a href="#discover" className={btnGhost}>Discover the Storm</a>
+            </div>
+          </div>
+        </section>
+
+        {/* INTRO */}
+        <section id="discover" aria-labelledby="intro-title" className="scroll-mt-20 py-24 lg:py-36">
+          <div className="mx-auto grid max-w-7xl items-center gap-16 px-6 lg:grid-cols-2 lg:px-10">
+            <div className="relative">
+              <div className="absolute -inset-6 -z-10 bg-secondary" />
+              <img
+                src={PRODUCT_IMAGE_URL}
+                alt="Storm Deluxe residential ozone laundry unit"
+                width={800}
+                height={800}
+                loading="lazy"
+                className="mx-auto aspect-square w-full max-w-lg object-contain"
+              />
+            </div>
+            <div>
+              <p className="eyebrow text-primary">Meet the Storm Deluxe</p>
+              <h2 id="intro-title" className="mt-5 text-3xl font-light leading-tight sm:text-5xl">
+                The Power of Ozone. <span className="font-semibold">The Luxury of a Better Clean.</span>
+              </h2>
+              <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground">
+                <p>Meet the Storm Deluxe, a premium residential ozone laundry system designed to transform the way you care for your laundry.</p>
+                <p>By introducing ozone into the wash water, the Storm helps clean, deodorize, and sanitize laundry while reducing dependence on conventional laundry chemicals.</p>
+                <p>Designed for residential use, it works with a wide range of household washing machines, including high-efficiency models.</p>
+              </div>
+              <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+                Explore Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* BENEFITS */}
+        <section aria-labelledby="benefits-title" className="bg-secondary py-24 lg:py-32">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <p className="eyebrow text-center text-primary">Residential Benefits</p>
+            <h2 id="benefits-title" className="mx-auto mt-5 max-w-3xl text-center text-3xl font-light sm:text-5xl">
+              Everything Your Laundry <span className="font-semibold">Should Feel Like.</span>
+            </h2>
+            <ul className="mt-16 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
+              {BENEFITS.map(({ icon: Icon, title, text }) => (
+                <li key={title} className="group bg-card p-10 transition-colors hover:bg-background">
+                  <Icon className="h-8 w-8 text-accent transition-transform duration-500 group-hover:-translate-y-1" strokeWidth={1.25} aria-hidden />
+                  <h3 className="mt-8 font-display text-lg font-semibold uppercase tracking-[0.25em]">{title}</h3>
+                  <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* HOW IT WORKS */}
+        <section aria-labelledby="how-title" className="py-24 lg:py-36">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+              <div>
+                <p className="eyebrow text-primary">How It Works</p>
+                <h2 id="how-title" className="mt-5 max-w-2xl text-3xl font-light sm:text-5xl">
+                  A Powerful Clean <span className="font-semibold">Begins With Water.</span>
+                </h2>
+              </div>
+              <Droplets className="hidden h-12 w-12 text-primary lg:block" strokeWidth={1} aria-hidden />
+            </div>
+            <ol className="mt-16 grid gap-10 md:grid-cols-3">
+              {STEPS.map((s) => (
+                <li key={s.n}>
+                  <div className="overflow-hidden">
+                    <img src={s.img} alt="" width={800} height={1000} loading="lazy" className="aspect-[4/5] w-full object-cover transition-transform duration-[1.5s] hover:scale-105" />
+                  </div>
+                  <p className="mt-6 font-display text-sm font-semibold tracking-[0.3em] text-primary">STEP {s.n}</p>
+                  <h3 className="mt-3 text-xl font-semibold">{s.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* LIFESTYLE */}
+        <section aria-labelledby="life-title" className="bg-ink">
+          <div className="relative h-[80vh] min-h-[520px] overflow-hidden">
+            <img src={bed} alt="Luxury bed dressed in brilliant-white sheets" width={1600} height={1072} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+            <div className="absolute inset-0 bg-side-scrim" />
+            <div className="relative mx-auto flex h-full max-w-7xl items-center px-6 lg:px-10">
+              <div className="max-w-lg">
+                <h2 id="life-title" className="text-3xl font-light leading-tight text-ink-foreground sm:text-5xl">
+                  Bring the Feeling of <span className="font-semibold">Freshness Home.</span>
+                </h2>
+                <p className="mt-6 text-base leading-relaxed text-ink-foreground/85">
+                  From the sheets you sleep in to the towels you reach for every day, experience a better approach to caring for the
+                  fabrics your family uses most.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3">
+            <img src={towels} alt="Fluffy white bath towels" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+            <img src={folding} alt="Freshly folded white sheets and clothing" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+            <img src={laundryRoom} alt="Premium residential laundry room" width={1920} height={1088} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+          </div>
+        </section>
+
+        {/* SPOTLIGHT */}
+        <section aria-labelledby="spot-title" className="py-24 lg:py-36">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <p className="eyebrow text-center text-primary">Product Spotlight</p>
+            <h2 id="spot-title" className="mt-5 text-center text-3xl font-light sm:text-5xl">
+              Meet Your New <span className="font-semibold">Laundry Essential.</span>
+            </h2>
+            <div className="mt-16 grid gap-12 bg-card p-8 shadow-soft lg:grid-cols-2 lg:p-14">
+              <div className="flex items-center justify-center bg-secondary p-8">
+                <img src={PRODUCT_IMAGE_ALT_URL} alt="GLS² Storm Deluxe ozone laundry system" width={800} height={800} loading="lazy" className="w-full max-w-md object-contain" />
+              </div>
+              <div>
+                <h3 className="text-2xl font-semibold sm:text-3xl">GLS² Storm Deluxe</h3>
+                <p className="mt-2 text-sm uppercase tracking-[0.2em] text-muted-foreground">Premium Residential Ozone Laundry System</p>
+                <p className="mt-6 leading-relaxed text-muted-foreground">
+                  A premium, commercial-grade, all-in-one ozone laundry system engineered for home use — far better results from your
+                  laundry and a significantly reduced environmental impact.
+                </p>
+                <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+                  {FEATURES.map((f) => (
+                    <li key={f} className="flex gap-3 text-sm">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+                <dl className="mt-10 divide-y divide-border border-y border-border text-sm">
+                  {SPECS.map(([k, v]) => (
+                    <div key={k} className="flex justify-between gap-6 py-3">
+                      <dt className="text-muted-foreground">{k}</dt>
+                      <dd className="text-right font-medium">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+                  Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section aria-labelledby="faq-title" className="bg-secondary py-24 lg:py-32">
+          <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1fr_2fr] lg:px-10">
+            <div>
+              <p className="eyebrow text-primary">FAQ</p>
+              <h2 id="faq-title" className="mt-5 text-3xl font-light sm:text-4xl">
+                Frequently Asked <span className="font-semibold">Questions.</span>
+              </h2>
+            </div>
+            <Accordion type="single" collapsible className="w-full">
+              {FAQ.map((f, i) => (
+                <AccordionItem key={f.q} value={`q${i}`} className="border-border">
+                  <AccordionTrigger className="py-6 text-left font-display text-base font-medium hover:no-underline">{f.q}</AccordionTrigger>
+                  <AccordionContent className="pb-6 text-base leading-relaxed text-muted-foreground">{f.a}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </section>
+
+        {/* FINAL CTA */}
+        <section aria-labelledby="cta-title" className="relative flex min-h-[70vh] items-center overflow-hidden bg-ink">
+          <img src={towels} alt="" width={1200} height={1504} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-ink/55" />
+          <div className="relative mx-auto max-w-3xl px-6 py-24 text-center">
+            <h2 id="cta-title" className="text-3xl font-light leading-tight text-ink-foreground sm:text-5xl">
+              Experience the Difference of <span className="font-semibold">Storm Deluxe.</span>
+            </h2>
+            <p className="mt-6 text-lg text-ink-foreground/85">
+              Discover a smarter, fresher, and more sustainable approach to residential laundry.
+            </p>
+            <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+              Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
+            </a>
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
