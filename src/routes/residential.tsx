@@ -152,7 +152,7 @@ function ResidentialPage() {
               Enjoy Fresher, Brighter, Cleaner, Safer, Softer, Greener linen while significantly reducing your reliance on traditional laundry chemicals
             </p>
             <div className="animate-rise mt-10 flex flex-col gap-4 [animation-delay:450ms] sm:flex-row">
-              <a href={STORM_DELUXE_URL} className={btnPrimary}>
+              <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={btnPrimary}>
                 Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
               <a href="#discover" className={btnGhost}>Discover the Storm</a>
@@ -184,7 +184,7 @@ function ResidentialPage() {
                 <p>By combining ozone with the wash water, the Storm Deluxe transforms your washer into a very powerful cleaning, deodorizing, and sanitizing machine</p>
                 <p>The Storm Deluxe works with virtually every washing machine, including High Efficiency front loading washers</p>
               </div>
-              <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+              <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={`${btnPrimary} mt-10`}>
                 Explore Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
             </div>
@@ -267,6 +267,9 @@ function ResidentialPage() {
             <h2 id="spot-title" className="mt-5 text-center text-3xl font-light sm:text-5xl">
               Meet Your New <span className="font-semibold">Laundry Essential</span>
             </h2>
+            <p className="mt-4 text-center font-display text-lg uppercase tracking-[0.25em] text-primary">
+              Green Laundry System<sup>2</sup>
+            </p>
             <div className="mt-16 grid gap-12 bg-card p-8 shadow-soft lg:grid-cols-2 lg:p-14">
               <div className="flex items-center justify-center bg-secondary p-8">
                 <img src={PRODUCT_IMAGE_ALT_URL} alt="GLS² Storm Deluxe ozone laundry system" width={800} height={800} loading="lazy" className="w-full max-w-md object-contain" />
@@ -293,7 +296,7 @@ function ResidentialPage() {
                     </div>
                   ))}
                 </dl>
-                <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+                <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={`${btnPrimary} mt-10`}>
                   Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
               </div>
@@ -332,7 +335,7 @@ function ResidentialPage() {
             <p className="mt-6 text-lg text-ink-foreground/85">
               Discover a smarter, fresher, and more sustainable approach to residential laundry.
             </p>
-            <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+            <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={`${btnPrimary} mt-10`}>
               Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
             </a>
           </div>
