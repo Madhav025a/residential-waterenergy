@@ -177,7 +177,7 @@ function ResidentialPage() {
             <div>
               <p className="eyebrow text-primary">Meet the Storm Deluxe</p>
               <h2 id="intro-title" className="mt-5 text-3xl font-light leading-tight sm:text-5xl">
-                The Power of Ozone. <span className="font-semibold">The Luxury of a Better Clean.</span>
+                The Power of Ozone. <span className="font-semibold">The Luxury of a Better Clean</span>
               </h2>
               <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground">
                 <p>Meet the Storm Deluxe, a premium residential ozone laundry system designed to transform the way you care for your laundry.</p>
@@ -196,7 +196,7 @@ function ResidentialPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <p className="eyebrow text-center text-primary">Residential Benefits</p>
             <h2 id="benefits-title" className="mx-auto mt-5 max-w-3xl text-center text-3xl font-light sm:text-5xl">
-              Everything Your Laundry <span className="font-semibold">Should Feel Like.</span>
+              Everything Your Laundry <span className="font-semibold">Should Feel Like</span>
             </h2>
             <ul className="mt-16 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
               {BENEFITS.map(({ icon: Icon, title, text }) => (
@@ -217,7 +217,7 @@ function ResidentialPage() {
               <div>
                 <p className="eyebrow text-primary">How It Works</p>
                 <h2 id="how-title" className="mt-5 max-w-2xl text-3xl font-light sm:text-5xl">
-                  A Powerful Clean <span className="font-semibold">Begins With Water.</span>
+                  A Powerful Clean <span className="font-semibold">Begins With Water</span>
                 </h2>
               </div>
               <Droplets className="hidden h-12 w-12 text-primary lg:block" strokeWidth={1} aria-hidden />
@@ -245,7 +245,7 @@ function ResidentialPage() {
             <div className="relative mx-auto flex h-full max-w-7xl items-center px-6 lg:px-10">
               <div className="max-w-lg">
                 <h2 id="life-title" className="text-3xl font-light leading-tight text-ink-foreground sm:text-5xl">
-                  Bring the Joy of True <span className="font-semibold">Cleanliness Home.</span>
+                  Bring the Joy of True <span className="font-semibold">Cleanliness Home</span>
                 </h2>
                 <p className="mt-6 text-base leading-relaxed text-ink-foreground/85">
                   From the sheets you sleep in to the towels you reach for every day, your family deserves to enjoy a luxury you never realized was so easy to deliver
