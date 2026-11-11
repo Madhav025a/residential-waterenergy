@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { ArrowRight, Droplets, Leaf, ShieldCheck, Sparkles, Sun, Wind, Feather } from "lucide-react";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -77,38 +78,46 @@ const FEATURES = [
   "Permanent magnet softens water",
 ];
 
-const FAQ = [
+const FAQ: { q: string; a: ReactNode }[] = [
   {
-    q: "What is an ozone laundry system?",
-    a: "An ozone laundry system introduces ozone — sometimes called supercharged oxygen — into the water going to your washing machine, so your laundry is washed in ozone-enriched water to help clean, deodorize, and sanitize it.",
+    q: "What is ozone laundry?",
+    a: "An ozone laundry system combines ozone — sometimes called supercharged oxygen — with the cold water going to your washer. This ozone can then be applied directly to cleaning, brightening, sanitizing, and deodorizing every last piece of your laundry.",
   },
   {
     q: "How does the Storm Deluxe work?",
-    a: "The Storm Deluxe connects to the water supply for your washer and delivers dissolved ozone into the wash water. It runs automatically, and a digital control panel shows power, ozone production (High, Low, Off), and a flow indicator.",
+    a: "The Storm Deluxe connects to the cold water supply for your washer and does its magic totally automatically, with no maintenance required. It delivers cold water with dissolved ozone to the washer where the ozone does the rest. It has an LED readout that shows what it's doing while it's running.",
   },
   {
-    q: "Can I use Storm Deluxe with my existing washing machine?",
+    q: "Can I use the Storm Deluxe with my existing washing machine?",
     a: "Yes. The GLS² Storm Deluxe is designed to work with all residential washers.",
   },
   {
-    q: "Is Storm Deluxe compatible with high-efficiency washers?",
-    a: "Yes. It is designed to work with HE washers, which use less water than conventional top-loading washers.",
+    q: "Is the Storm Deluxe compatible with high-efficiency (HE) washers?",
+    a: "Yes! The Storm Deluxe is designed to work with all HE washers that are designed to use less water than conventional top-loading washers.",
   },
   {
     q: "Does ozone replace traditional laundry detergent?",
-    a: "Not entirely. Water Energy recommends using only a small amount of detergent — a reduction of 70% or more — and eliminating chlorine bleach and fabric softener for the best results.",
+    a: "Not entirely. Water Energy recommends that you reduce your detergent use by 70% to 80% compared to what you were using before the Storm Deluxe, and totally eliminating chlorine bleach and fabric softeners which you will no longer need.",
   },
   {
-    q: "How does ozone help remove odors?",
-    a: "Ozone deodorizes laundry and destroys mold spores and the bacteria that cause odors, which helps keep clothes from souring and helps keep HE washers smelling good too.",
+    q: "How does ozone help destroy odors?",
+    a: "Ozone destroys odor molecules at the molecular level, permanently altering them and destroying their odor-causing nature; ozone also kills bacteria and mold spores which prevents them from growing and causing wet laundry to sour, and prevents moldy odors in towels longer than what you're accustomed to.",
   },
   {
-    q: "Does Storm Deluxe require regular maintenance?",
-    a: "No. The Storm Deluxe operates automatically and requires no maintenance.",
+    q: "Does the Storm Deluxe require maintenance?",
+    a: "No. The Storm Deluxe is maintenance-free! It requires no ongoing maintenance, other than to keep it clean and dry.",
   },
   {
-    q: "How difficult is installation?",
-    a: "Most people can install the unit in 30 minutes or less. See the Installation Tips page on waterenergy.com for guidance.",
+    q: "How difficult is the installation?",
+    a: (
+      <>
+        Most people can install the unit in 30 minutes or less. See full details and installation instructions in the Owner's Manual, and installation tips at{" "}
+        <a href="https://waterenergy.com/installation-tips/" target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-4">
+          waterenergy.com/installation-tips
+        </a>
+        .
+      </>
+    ),
   },
 ];
 
