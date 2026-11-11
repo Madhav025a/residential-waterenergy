@@ -22,7 +22,7 @@ export function SiteHeader() {
       )}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
-        <a href="https://waterenergy.com/" aria-label="Water Energy home" className="shrink-0">
+        <a href="https://waterenergy.com/" target="_blank" rel="noreferrer" aria-label="Water Energy home" className="shrink-0">
           <img src={LOGO_URL} alt="Water Energy" width={180} height={48} className="h-10 w-auto brightness-0 invert" />
         </a>
 
@@ -32,6 +32,8 @@ export function SiteHeader() {
               <li key={item.label} className="group relative">
                 <a
                   href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
                   className="flex items-center gap-1 py-6 font-display text-xs font-medium uppercase tracking-[0.2em] text-ink-foreground/85 transition-colors hover:text-ink-foreground"
                 >
                   {item.label}
@@ -41,7 +43,7 @@ export function SiteHeader() {
                   <ul className="invisible absolute left-1/2 top-full w-64 -translate-x-1/2 bg-card py-3 opacity-0 shadow-soft transition-all group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                     {item.children.map((c) => (
                       <li key={c.label}>
-                        <a href={c.href} className="block px-5 py-2 text-sm text-card-foreground hover:bg-secondary hover:text-primary">
+                        <a href={c.href} target="_blank" rel="noreferrer" className="block px-5 py-2 text-sm text-card-foreground hover:bg-secondary hover:text-primary">
                           {c.label}
                         </a>
                       </li>
@@ -56,6 +58,8 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <a
             href={SHOP_URL}
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center gap-2 bg-primary px-5 py-3 font-display text-xs font-semibold uppercase tracking-[0.2em] text-primary-foreground transition-colors hover:bg-primary/85"
           >
             <ShoppingBag className="h-4 w-4" aria-hidden /> Shop
@@ -77,14 +81,14 @@ export function SiteHeader() {
           <ul>
             {NAV.map((item) => (
               <li key={item.label} className="border-b border-ink-foreground/10 py-3">
-                <a href={item.href} className="font-display text-sm uppercase tracking-[0.2em] text-ink-foreground">
+                <a href={item.href} target="_blank" rel="noreferrer" className="font-display text-sm uppercase tracking-[0.2em] text-ink-foreground">
                   {item.label}
                 </a>
                 {item.children && (
                   <ul className="mt-2 space-y-2 pl-4">
                     {item.children.map((c) => (
                       <li key={c.label}>
-                        <a href={c.href} className="text-sm text-ink-foreground/70">{c.label}</a>
+                        <a href={c.href} target="_blank" rel="noreferrer" className="text-sm text-ink-foreground/70">{c.label}</a>
                       </li>
                     ))}
                   </ul>
