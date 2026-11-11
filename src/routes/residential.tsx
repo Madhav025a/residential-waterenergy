@@ -44,8 +44,8 @@ const BENEFITS = [
   { icon: Wind, title: "Fresher", text: "Enjoy sun-drenched freshness by destroying all the odors that traditional washing can leave behind" },
   { icon: Sun, title: "Brighter", text: "Restore whiteness and brightness to your sheets and towels without using those questionable optical brighteners (nano-particles that reflect UV light)" },
   { icon: Sparkles, title: "Cleaner", text: "Ozone saturated water supercharges cleaning, deodorizing, and sanitizing" },
-  { icon: Feather, title: "Softer", text: "\u00a0Ozone eliminates harsh chemicals and their scratchy residues, and it removes hard water deposits from your towels to make them softer and fluffier over time" },
   { icon: ShieldCheck, title: "Safer", text: "Stop using bleach, fabric softener, and almost all detergent and eliminate chemical residues that can cause skin irritations, disrupt your endocrine system, and create cancerous vapors.\u00a0 Ozone destroys allergens so you get fully hypoallergenic linen" },
+  { icon: Feather, title: "Softer", text: "\u00a0Ozone eliminates harsh chemicals and their scratchy residues, and it removes hard water deposits from your towels to make them softer and fluffier over time" },
   { icon: Leaf, title: "Greener", text: "Huge reduction in environmental impact!\u00a0 Cut carbon footprint immensely; greatly reduce plastic waste; drastically reduce impact to surface water supplies from wastewater discharge; huge improvement to indoor air quality; greatly extend linen life" },
 ];
 
