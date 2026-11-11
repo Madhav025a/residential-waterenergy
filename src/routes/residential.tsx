@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { PRODUCT_IMAGE_ALT_URL, PRODUCT_IMAGE_URL, STORM_DELUXE_URL } from "@/components/site/links";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import heroVideo from "@/assets/hero-residential-stable.mp4.asset.json";
+import heroVideo from "@/assets/videos/exterior-laundry-continuous.mp4.asset.json";
 import residence from "@/assets/residence.jpg";
 import laundryRoom from "@/assets/laundry-room.jpg";
 import bed from "@/assets/luxury-bed.jpg";
