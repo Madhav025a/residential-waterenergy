@@ -328,7 +328,7 @@ function ResidentialPage() {
           <div className="absolute inset-0 bg-ink/55" />
           <div className="relative mx-auto max-w-3xl px-6 py-24 text-center">
             <h2 id="cta-title" className="text-3xl font-light leading-tight text-ink-foreground sm:text-5xl">
-              Experience the Difference of <span className="font-semibold">Storm Deluxe.</span>
+              Experience the Difference of <span className="font-semibold">Storm Deluxe</span>
             </h2>
             <p className="mt-6 text-lg text-ink-foreground/85">
               Discover a smarter, fresher, and more sustainable approach to residential laundry.
