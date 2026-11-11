@@ -6,7 +6,8 @@ import { PRODUCT_IMAGE_ALT_URL, PRODUCT_IMAGE_URL, STORM_DELUXE_URL } from "@/co
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import heroVideo from "@/assets/videos/exterior-laundry-continuous.mp4.asset.json";
 import residence from "@/assets/residence.jpg";
-import laundryRoom from "@/assets/laundry-room.jpg";
+import laundryRoomAsset from "@/assets/laundry-room-washer-dryer-storm.png.asset.json";
+const laundryRoom = laundryRoomAsset.url;
 import bed from "@/assets/luxury-bed.jpg";
 import towels from "@/assets/white-towels.jpg";
 import folding from "@/assets/folding-linens.jpg";
