@@ -145,7 +145,7 @@ function ResidentialPage() {
               id="hero-title"
               className="animate-rise mt-6 max-w-4xl text-4xl font-light leading-[1.05] tracking-tight text-ink-foreground [animation-delay:150ms] sm:text-6xl lg:text-7xl"
             >
-              A New Standard in <span className="font-semibold">Luxury Laundry.</span>
+              A New Standard in <span className="font-semibold">Luxury Laundry</span>
             </h1>
             <p className="animate-rise mt-6 max-w-xl text-base leading-relaxed text-ink-foreground/85 [animation-delay:300ms] sm:text-lg">
               Experience the power of ozone laundry technology with a Storm Deluxe
