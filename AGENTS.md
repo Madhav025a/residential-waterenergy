@@ -10,4 +10,4 @@
 <!-- LOVABLE:END -->
 
 - External waterenergy.com nav/footer destinations live in src/components/site/links.ts; the landing page is /residential and / redirects to it. Why: this page extends the existing site, so links must stay centralized.
-- Render the closing hero laundry shot from one corrected still with deterministic camera motion rather than interpolating different appliance frames. Why: fixed image proportions prevent product scale drift and appliance morphing.
+- Use a continuous exterior-to-interior camera clip ending at the corrected laundry composition, then deterministic motion from its matched final frame for the closing shot. Why: preserve a visible journey through the house while preventing appliance morphing in the close-up.
