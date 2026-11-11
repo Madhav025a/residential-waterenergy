@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { ArrowRight, Droplets, Leaf, ShieldCheck, Sparkles, Sun, Wind, Feather } from "lucide-react";
+import { ArrowRight, Download, Droplets, Leaf, ShieldCheck, Sparkles, Sun, Wind, Feather } from "lucide-react";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { PRODUCT_IMAGE_ALT_URL, PRODUCT_IMAGE_URL, STORM_DELUXE_URL } from "@/components/site/links";
@@ -296,9 +296,14 @@ function ResidentialPage() {
                     </div>
                   ))}
                 </dl>
-                <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={`${btnPrimary} mt-10`}>
-                  Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
-                </a>
+                <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                  <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={btnPrimary}>
+                    Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
+                  </a>
+                  <a href="/downloads/Storm_Deluxe_Owners_Manual.pdf" download="Storm_Deluxe_Owners_Manual.pdf" className="inline-flex items-center justify-center gap-3 border border-primary px-8 py-4 font-display text-xs font-semibold uppercase tracking-[0.25em] text-primary transition-all hover:bg-primary hover:text-primary-foreground">
+                    Download Owner's Manual <Download className="h-4 w-4" aria-hidden />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
