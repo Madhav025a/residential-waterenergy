@@ -246,7 +246,7 @@ function ResidentialPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3">
             <img src={towels} alt="Fluffy white bath towels" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
             <img src={folding} alt="Freshly folded white sheets and clothing" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
-            <img src={laundryRoom} alt="Premium residential laundry room" width={1920} height={1088} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+            <img src={laundryRoom} alt="Premium residential laundry room with washer, dryer, and Storm Deluxe unit" width={1428} height={940} loading="lazy" className="aspect-[4/5] w-full object-cover" />
           </div>
         </section>
 
