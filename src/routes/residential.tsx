@@ -111,11 +111,16 @@ const FAQ: { q: string; a: ReactNode }[] = [
     q: "How difficult is the installation?",
     a: (
       <>
-        Most people can install the unit in 30 minutes or less. See full details and installation instructions in the Owner's Manual, and installation tips at{" "}
+        Most people can install the unit in 30 minutes or less. See full details and installation instructions in the Owner's Manual –{" "}
+        <a href="/downloads/Storm_Deluxe_Owners_Manual.pdf" download className="font-medium text-primary underline underline-offset-4">
+          Download the Owner's Manual
+        </a>
+        <br />
+        <br />
+        Installation tips can be found here:{" "}
         <a href="https://waterenergy.com/installation-tips/" target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-4">
           waterenergy.com/installation-tips
         </a>
-        .
       </>
     ),
   },
