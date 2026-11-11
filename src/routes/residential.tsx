@@ -335,7 +335,7 @@ function ResidentialPage() {
             <p className="mt-6 text-lg text-ink-foreground/85">
               Discover a smarter, fresher, and more sustainable approach to residential laundry.
             </p>
-            <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
+            <a href={STORM_DELUXE_URL} target="_blank" rel="noreferrer" className={`${btnPrimary} mt-10`}>
               Shop Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
             </a>
           </div>
