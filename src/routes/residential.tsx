@@ -49,7 +49,7 @@ const BENEFITS = [
 ];
 
 const STEPS = [
-  { n: "01", title: "Water Meets Ozone", text: "The Storm Deluxe combines ozone and water to create a powerful elixir", img: laundryRoom },
+  { n: "01", title: "Water Meets Ozone", text: "The Storm Deluxe combines ozone and water to create a powerful elixir", img: laundryRoomV2 },
   { n: "02", title: "Ozone-Enhanced Washing", text: "Dissolved ozone in the water can now be applied directly to the job at hand to remove dirt, oils, and stains, and to destroy odors, and any living pathogens\u00a0\u00a0", img: towels },
   { n: "03", title: "Magically Fresh Laundry", text: "Experience brilliant-looking linen, Heavenly soft sheets and towels, and sun-fresh laundry right out of the dryer", img: bed },
 ];
