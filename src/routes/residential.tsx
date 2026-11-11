@@ -8,6 +8,8 @@ import heroVideo from "@/assets/videos/exterior-laundry-continuous.mp4.asset.jso
 import residence from "@/assets/residence.jpg";
 import laundryRoomAsset from "@/assets/laundry-room-washer-dryer-storm.png.asset.json";
 const laundryRoom = laundryRoomAsset.url;
+import laundryRoomV2Asset from "@/assets/laundry-room-storm-v2.jpg.asset.json";
+const laundryRoomV2 = laundryRoomV2Asset.url;
 import bed from "@/assets/luxury-bed.jpg";
 import towels from "@/assets/white-towels.jpg";
 import folding from "@/assets/folding-linens.jpg";
@@ -246,7 +248,7 @@ function ResidentialPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3">
             <img src={towels} alt="Fluffy white bath towels" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
             <img src={folding} alt="Freshly folded white sheets and clothing" width={1200} height={1504} loading="lazy" className="aspect-[4/5] w-full object-cover" />
-            <img src={laundryRoom} alt="Premium residential laundry room with washer, dryer, and Storm Deluxe unit" width={1428} height={940} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+            <img src={laundryRoomV2} alt="Premium residential laundry room with washer, dryer, and Storm Deluxe unit" width={1428} height={940} loading="lazy" className="aspect-[4/5] w-full object-cover" />
           </div>
         </section>
 
