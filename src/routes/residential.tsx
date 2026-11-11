@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { ArrowRight, Droplets, Leaf, ShieldCheck, Sparkles, Sun, Wind, Feather } from "lucide-react";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -77,7 +78,7 @@ const FEATURES = [
   "Permanent magnet softens water",
 ];
 
-const FAQ: { q: string; a: React.ReactNode }[] = [
+const FAQ: { q: string; a: ReactNode }[] = [
   {
     q: "What is ozone laundry?",
     a: "An ozone laundry system combines ozone — sometimes called supercharged oxygen — with the cold water going to your washer. This ozone can then be applied directly to cleaning, brightening, sanitizing, and deodorizing every last piece of your laundry.",
