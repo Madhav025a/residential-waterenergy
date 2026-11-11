@@ -141,7 +141,6 @@ function ResidentialPage() {
           />
           <div className="absolute inset-0 bg-hero-scrim" />
           <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-20 lg:px-10 lg:pb-28">
-            <p className="eyebrow animate-rise text-ink-foreground/80">Storm Deluxe · Residential</p>
             <h1
               id="hero-title"
               className="animate-rise mt-6 max-w-4xl text-4xl font-light leading-[1.05] tracking-tight text-ink-foreground [animation-delay:150ms] sm:text-6xl lg:text-7xl"
