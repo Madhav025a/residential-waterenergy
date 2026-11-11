@@ -37,18 +37,18 @@ const btnGhost =
   "inline-flex items-center justify-center gap-3 border border-ink-foreground/60 px-8 py-4 font-display text-xs font-semibold uppercase tracking-[0.25em] text-ink-foreground transition-all hover:bg-ink-foreground hover:text-ink";
 
 const BENEFITS = [
-  { icon: Wind, title: "Fresher", text: "Enjoy fresh-smelling laundry by addressing the odors that traditional washing can leave behind." },
-  { icon: Sun, title: "Brighter", text: "Help restore the brightness of white linens and towels without relying on optical brighteners." },
-  { icon: Sparkles, title: "Cleaner", text: "Ozone-enriched water helps remove dirt, odors, and microorganisms from laundry." },
-  { icon: Feather, title: "Softer", text: "Reduce chemical residues that can leave towels and fabrics feeling stiff." },
-  { icon: ShieldCheck, title: "Safer", text: "Reduce reliance on harsh laundry chemicals and chlorine-based products." },
-  { icon: Leaf, title: "Greener", text: "Reduce chemical consumption and the environmental impact associated with conventional laundry practices." },
+  { icon: Wind, title: "Fresher", text: "Enjoy sun-drenched freshness by destroying all the odors that traditional washing can leave behind" },
+  { icon: Sun, title: "Brighter", text: "Restore whiteness and brightness to your sheets and towels without using those questionable optical brighteners (nano-particles that reflect UV light)" },
+  { icon: Sparkles, title: "Cleaner", text: "Ozone saturated water supercharges cleaning, deodorizing, and sanitizing" },
+  { icon: Feather, title: "Softer", text: "\u00a0Ozone eliminates harsh chemicals and their scratchy residues, and it removes hard water deposits from your towels to make them softer and fluffier over time" },
+  { icon: ShieldCheck, title: "Safer", text: "Stop using bleach, fabric softener, and almost all detergent and eliminate chemical residues that can cause skin irritations, disrupt your endocrine system, and create cancerous vapors.\u00a0 Ozone destroys allergens so you get fully hypoallergenic linen" },
+  { icon: Leaf, title: "Greener", text: "Huge reduction in environmental impact!\u00a0 Cut carbon footprint immensely; greatly reduce plastic waste; drastically reduce impact to surface water supplies from wastewater discharge; huge improvement to indoor air quality; greatly extend linen life" },
 ];
 
 const STEPS = [
-  { n: "01", title: "Water Meets Ozone", text: "The Storm Deluxe introduces ozone into the water supplied to the washing machine.", img: laundryRoom },
-  { n: "02", title: "Ozone-Enhanced Washing", text: "Ozone-enriched water works during the washing cycle to help clean, deodorize, and sanitize laundry.", img: towels },
-  { n: "03", title: "Beautifully Fresh Laundry", text: "Enjoy softer-feeling fabrics, fresher-smelling laundry, and brilliant-looking linens.", img: bed },
+  { n: "01", title: "Water Meets Ozone", text: "The Storm Deluxe combines ozone and water to create a powerful elixir", img: laundryRoom },
+  { n: "02", title: "Ozone-Enhanced Washing", text: "Dissolved ozone in the water can now be applied directly to the job at hand to remove dirt, oils, and stains, and to destroy odors, and any living pathogens\u00a0\u00a0", img: towels },
+  { n: "03", title: "Magically Fresh Laundry", text: "Experience brilliant-looking linen, Heavenly soft sheets and towels, and sun-fresh laundry right out of the dryer", img: bed },
 ];
 
 // Sourced from the Storm Deluxe product page on waterenergy.com.
@@ -137,8 +137,8 @@ function ResidentialPage() {
               A New Standard in <span className="font-semibold">Luxury Laundry.</span>
             </h1>
             <p className="animate-rise mt-6 max-w-xl text-base leading-relaxed text-ink-foreground/85 [animation-delay:300ms] sm:text-lg">
-              Experience the power of ozone laundry technology with Storm Deluxe. Enjoy fresher, brighter, softer laundry while
-              reducing your reliance on traditional laundry chemicals.
+              Experience the power of ozone laundry technology with a Storm Deluxe
+              Enjoy Fresher, Brighter, Cleaner, Safer, Softer, Greener linen while significantly reducing your reliance on traditional laundry chemicals
             </p>
             <div className="animate-rise mt-10 flex flex-col gap-4 [animation-delay:450ms] sm:flex-row">
               <a href={STORM_DELUXE_URL} className={btnPrimary}>
@@ -170,8 +170,8 @@ function ResidentialPage() {
               </h2>
               <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground">
                 <p>Meet the Storm Deluxe, a premium residential ozone laundry system designed to transform the way you care for your laundry.</p>
-                <p>By introducing ozone into the wash water, the Storm helps clean, deodorize, and sanitize laundry while reducing dependence on conventional laundry chemicals.</p>
-                <p>Designed for residential use, it works with a wide range of household washing machines, including high-efficiency models.</p>
+                <p>By combining ozone with the wash water, the Storm Deluxe transforms your washer into a very powerful cleaning, deodorizing, and sanitizing machine</p>
+                <p>The Storm Deluxe works with virtually every washing machine, including High Efficiency front loading washers</p>
               </div>
               <a href={STORM_DELUXE_URL} className={`${btnPrimary} mt-10`}>
                 Explore Storm Deluxe <ArrowRight className="h-4 w-4" aria-hidden />
@@ -234,11 +234,10 @@ function ResidentialPage() {
             <div className="relative mx-auto flex h-full max-w-7xl items-center px-6 lg:px-10">
               <div className="max-w-lg">
                 <h2 id="life-title" className="text-3xl font-light leading-tight text-ink-foreground sm:text-5xl">
-                  Bring the Feeling of <span className="font-semibold">Freshness Home.</span>
+                  Bring the Joy of True <span className="font-semibold">Cleanliness Home.</span>
                 </h2>
                 <p className="mt-6 text-base leading-relaxed text-ink-foreground/85">
-                  From the sheets you sleep in to the towels you reach for every day, experience a better approach to caring for the
-                  fabrics your family uses most.
+                  From the sheets you sleep in to the towels you reach for every day, your family deserves to enjoy a luxury you never realized was so easy to deliver
                 </p>
               </div>
             </div>
@@ -255,7 +254,7 @@ function ResidentialPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <p className="eyebrow text-center text-primary">Product Spotlight</p>
             <h2 id="spot-title" className="mt-5 text-center text-3xl font-light sm:text-5xl">
-              Meet Your New <span className="font-semibold">Laundry Essential.</span>
+              Meet Your New <span className="font-semibold">Laundry Essential</span>
             </h2>
             <div className="mt-16 grid gap-12 bg-card p-8 shadow-soft lg:grid-cols-2 lg:p-14">
               <div className="flex items-center justify-center bg-secondary p-8">
@@ -263,10 +262,9 @@ function ResidentialPage() {
               </div>
               <div>
                 <h3 className="text-2xl font-semibold sm:text-3xl">GLS² Storm Deluxe</h3>
-                <p className="mt-2 text-sm uppercase tracking-[0.2em] text-muted-foreground">Premium Residential Ozone Laundry System</p>
+                <p className="mt-2 text-sm uppercase tracking-[0.2em] text-muted-foreground">PREMIUM RESIDENTIAL OZONE LAUNDRY</p>
                 <p className="mt-6 leading-relaxed text-muted-foreground">
-                  A premium, commercial-grade, all-in-one ozone laundry system engineered for home use — far better results from your
-                  laundry and a significantly reduced environmental impact.
+                  A premium, commercial-grade, all-in-one ozone laundry system engineered for home use.  Far better results and a significantly reduced environmental impact.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {FEATURES.map((f) => (
@@ -298,7 +296,7 @@ function ResidentialPage() {
             <div>
               <p className="eyebrow text-primary">FAQ</p>
               <h2 id="faq-title" className="mt-5 text-3xl font-light sm:text-4xl">
-                Frequently Asked <span className="font-semibold">Questions.</span>
+                  Frequently Asked <span className="font-semibold">Questions</span>
               </h2>
             </div>
             <Accordion type="single" collapsible className="w-full">
